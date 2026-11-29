@@ -34,22 +34,5 @@ Mini-VectorForge/
 * **RAII & Non-Copyable Managers**: Automatic file handle management with deleted copy constructors to prevent resource leakage.
 * **Observer Pattern**: Non-intrusive execution step tracing during top-K nearest-neighbor search.
 
-## Build Instructions
 
-```bash
-mkdir build && cd build
-cmake ..
-make -j4
-```
-
-## Running Tests
-
-```bash
-./vectorforge_tests
-```
-
-## Running CLI
-
-```bash
-./vectorforge_cli [dimension]
 ```
